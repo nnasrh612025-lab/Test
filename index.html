@@ -1,11 +1,85 @@
+
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#082f49"><title>منصة نصر علوان للاختبارات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#e0f2fe,#f8fafc 55%,#cffafe);font-family:Tahoma,Arial,sans-serif;color:#102a43;min-height:100vh}.top{background:#082f49;color:white;padding:16px max(18px,calc((100% - 850px)/2));display:flex;align-items:center;gap:13px;box-shadow:0 8px 25px #082f4930}.logo{width:45px;height:45px;border-radius:14px;background:#22d3ee;color:#082f49;display:grid;place-items:center;font-size:26px;font-weight:bold}.top b{display:block;font-size:17px}.top small{display:block;color:#bae6fd;margin-top:4px}main{width:min(850px,92%);margin:34px auto 55px}.panel{background:#fff;border:1px solid #dbeafe;border-radius:24px;padding:clamp(20px,5vw,42px);box-shadow:0 18px 55px #0c4a6e14;animation:appear .35s ease}.hidden{display:none}.eyebrow{color:#0891b2;font-weight:bold;font-size:14px}h1{font-size:clamp(25px,5vw,36px);margin:12px 0;color:#082f49}p{line-height:1.9;color:#526579}.welcome>p{margin-bottom:28px}form{display:grid;grid-template-columns:1fr 1fr;gap:17px}label{font-weight:bold;font-size:14px;color:#334e68}input{display:block;width:100%;margin-top:8px;padding:14px;border:1px solid #cbd5e1;border-radius:12px;font:inherit;outline:none}input:focus{border-color:#0891b2;box-shadow:0 0 0 3px #06b6d433}.primary,.secondary{border:0;border-radius:13px;padding:14px 22px;font:inherit;font-weight:bold;cursor:pointer;transition:.2s}.primary{background:#0891b2;color:white}.primary:hover{background:#0e7490;transform:translateY(-2px)}.secondary{background:#e2e8f0;color:#334155}.welcome form button{grid-column:1/-1;margin-top:8px}.note{font-size:12px;color:#64748b;margin-top:18px}.exam-head,.actions{display:flex;justify-content:space-between;align-items:center;gap:12px}.exam-head{font-weight:bold;color:#0e7490}.progress{height:9px;background:#e2e8f0;border-radius:20px;margin:18px 0 30px;overflow:hidden}.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#06b6d4,#0e7490);transition:width .3s}.qtype{font-size:13px;color:#0891b2;font-weight:bold;margin-bottom:12px}.question{font-size:clamp(19px,4vw,24px);line-height:1.9;font-weight:bold;margin:0 0 25px}.choices{display:grid;gap:12px}.choice{border:1px solid #cbd5e1;padding:15px;border-radius:14px;display:flex;gap:12px;align-items:center;cursor:pointer;line-height:1.6}.choice:has(input:checked){border-color:#0891b2;background:#ecfeff}.choice input{width:18px;height:18px;margin:0;accent-color:#0891b2}.answer{width:100%;padding:15px;border:1px solid #cbd5e1;border-radius:13px;font:inherit}.actions{margin-top:30px}.actions button{min-width:120px}.result-icon{width:65px;height:65px;border-radius:50%;background:#cffafe;color:#0e7490;display:grid;place-items:center;font-size:34px}.score{font-size:clamp(48px,12vw,76px);font-weight:bold;color:#0891b2;margin:18px 0}.details{background:#f1f5f9;border-radius:15px;padding:16px;line-height:2}.details b{color:#082f49}footer{text-align:center;padding:22px;color:#64748b;font-size:12px}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}@media(max-width:600px){form{grid-template-columns:1fr}.actions{flex-wrap:wrap}.actions button{flex:1}.top{padding:13px 4%}.panel{border-radius:19px}}
-@media print{body{background:white}.top,footer,.actions{display:none!important}.panel{box-shadow:none;border:0}.hidden{display:none!important}}
+
+:root{--navy:#082f49;--navy2:#0c4a6e;--cyan:#0891b2;--cyan2:#22d3ee;--ink:#102a43;--mute:#526579;--line:#dbe4ee;--ok:#059669;--okbg:#ecfdf5;--bad:#dc2626;--badbg:#fef2f2;--warn:#d97706;--warnbg:#fffbeb}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 500px at 85% -10%,#bae6fd88,transparent),radial-gradient(700px 500px at 0% 100%,#a5f3fc66,transparent),#f4f9fc;font-family:Cairo,Tahoma,Arial,sans-serif;color:var(--ink);min-height:100vh}
+.top{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;padding:14px max(18px,calc((100% - 900px)/2));display:flex;align-items:center;gap:14px;box-shadow:0 10px 30px #082f4933;position:sticky;top:0;z-index:5}
+.logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#67e8f9,var(--cyan2));color:var(--navy);display:grid;place-items:center;font-size:26px;font-weight:800;box-shadow:0 6px 16px #22d3ee55}
+.top b{display:block;font-size:17px}.top small{display:block;color:#bae6fd;margin-top:2px;font-size:12.5px}
+main{width:min(900px,92%);margin:30px auto 50px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(20px,5vw,40px);box-shadow:0 20px 60px #0c4a6e14}
+.hidden{display:none!important}
+.eyebrow{display:inline-block;color:var(--cyan);background:#ecfeff;border:1px solid #a5f3fc;padding:4px 14px;border-radius:30px;font-weight:700;font-size:13px}
+h1{font-size:clamp(24px,5vw,34px);margin:14px 0 6px;color:var(--navy);line-height:1.5}
+h3{margin:26px 0 12px;color:var(--navy);font-size:17px}
+p{line-height:1.9;color:var(--mute);margin:0 0 6px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label.f{font-weight:700;font-size:14px;color:#334e68}
+input.t{display:block;width:100%;margin-top:7px;padding:13px 14px;border:1.5px solid #cbd5e1;border-radius:13px;font:inherit;background:#fbfdff;outline:none;transition:.2s}
+input.t:focus,.answer:focus{border-color:var(--cyan);box-shadow:0 0 0 4px #06b6d426;background:#fff}
+.models{grid-column:1/-1}
+.models h3{margin-top:10px}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mcard{position:relative;cursor:pointer}
+.mcard input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.mcard span{display:flex;flex-direction:column;align-items:center;gap:2px;padding:18px 8px;border:2px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#fff,#f6fbfe);transition:.2s;text-align:center}
+.mcard em{font-style:normal;font-size:38px;font-weight:800;color:var(--cyan);line-height:1.2}
+.mcard b{color:var(--navy)}.mcard small{color:#64748b;font-size:12px}
+.mcard:hover span{transform:translateY(-3px);border-color:#67e8f9;box-shadow:0 10px 24px #0891b21f}
+.mcard input:checked+span{border-color:var(--cyan);background:linear-gradient(180deg,#ecfeff,#cffafe);box-shadow:0 10px 26px #0891b233}
+.mcard input:checked+span em{color:var(--navy)}
+.mcard input:focus-visible+span{outline:3px solid var(--cyan2);outline-offset:2px}
+.primary,.secondary{border:0;border-radius:14px;padding:14px 24px;font:inherit;font-weight:700;cursor:pointer;transition:.2s}
+.primary{background:linear-gradient(135deg,var(--cyan),#0e7490);color:#fff;box-shadow:0 8px 20px #0891b240}
+.primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px #0891b255}
+.secondary{background:#e8eef5;color:#334155}.secondary:hover{background:#dbe4ee}
+.primary:disabled,.secondary:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.start{grid-column:1/-1;margin-top:6px;font-size:17px}
+.note{font-size:12.5px;color:#64748b;margin-top:16px}
+.exam-head,.actions{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.exam-head{font-weight:700;color:#0e7490;flex-wrap:wrap}
+.badge{background:var(--navy);color:#fff;padding:4px 14px;border-radius:30px;font-size:13px}
+.progress{height:10px;background:#e2e8f0;border-radius:20px;margin:16px 0 28px;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#06b6d4,#0e7490);border-radius:20px;transition:width .35s}
+.qtype{font-size:13px;color:var(--cyan);font-weight:700;margin-bottom:10px}
+.question{font-size:clamp(18px,4vw,23px);line-height:1.9;font-weight:700;margin:0 0 24px;color:var(--navy)}
+.choices{display:grid;gap:12px}
+.choice{border:2px solid var(--line);padding:14px 16px;border-radius:15px;display:flex;gap:12px;align-items:center;cursor:pointer;line-height:1.7;transition:.15s;background:#fff}
+.choice:hover{border-color:#67e8f9;background:#f7fdff}
+.choice:has(input:checked){border-color:var(--cyan);background:#ecfeff;box-shadow:0 6px 16px #0891b21a}
+.choice input{width:19px;height:19px;margin:0;accent-color:var(--cyan)}
+.answer{width:100%;padding:14px;border:2px solid var(--line);border-radius:14px;font:inherit;outline:none;background:#fff}
+.actions{margin-top:28px}.actions button{min-width:130px}
+.result-top{text-align:center}
+.result-icon{width:70px;height:70px;border-radius:50%;background:linear-gradient(135deg,#cffafe,#a5f3fc);color:#0e7490;display:grid;place-items:center;font-size:36px;margin:0 auto 10px}
+.score{font-size:clamp(52px,13vw,82px);font-weight:800;color:var(--cyan);margin:6px 0;line-height:1.1}
+.details{background:#f1f7fb;border:1px solid var(--line);border-radius:16px;padding:16px 18px;line-height:2.1;margin-top:14px}
+.details b{color:var(--navy)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.stat{border-radius:14px;padding:12px;text-align:center;font-weight:700}
+.stat strong{display:block;font-size:26px}
+.stat.g{background:var(--okbg);color:var(--ok)}.stat.r{background:var(--badbg);color:var(--bad)}.stat.y{background:var(--warnbg);color:var(--warn)}
+.rev{border:1.5px solid var(--line);border-right-width:6px;border-radius:15px;padding:14px 16px;margin-bottom:12px;break-inside:avoid}
+.rev.ok{border-right-color:var(--ok);background:#f8fffb}.rev.no{border-right-color:var(--bad);background:#fffafa}.rev.skip{border-right-color:var(--warn);background:#fffdf7}
+.rev .q{font-weight:700;color:var(--navy);line-height:1.8;margin-bottom:6px}
+.rev .q i{font-style:normal;color:var(--mute);margin-left:6px}
+.rev .a{font-size:14.5px;line-height:1.9}
+.tag{display:inline-block;padding:1px 10px;border-radius:20px;font-size:12px;font-weight:700;margin-right:6px}
+.ok .tag{background:var(--okbg);color:var(--ok)}.no .tag{background:var(--badbg);color:var(--bad)}.skip .tag{background:var(--warnbg);color:var(--warn)}
+.you.bad{color:var(--bad);font-weight:700}.you.good{color:var(--ok);font-weight:700}.right{color:var(--ok);font-weight:700}
+footer{text-align:center;padding:22px;color:#64748b;font-size:12px}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.panel{animation:appear .35s ease}
+@media(max-width:600px){form{grid-template-columns:1fr}.mgrid{gap:8px}.mcard em{font-size:30px}.actions{flex-wrap:wrap}.actions button{flex:1}.top{padding:12px 4%}.stats{gap:6px}}
+@media print{body{background:#fff}.top,footer,.actions,.hero{display:none!important}.panel{box-shadow:none;border:0;animation:none}.hidden{display:none!important}.rev{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 
 /* ===== الموشن جرافيك في الواجهة ===== */
 .hero{position:relative;border-radius:20px;overflow:hidden;margin-bottom:28px;background:radial-gradient(120% 140% at 50% 0%,#0c4a6e 0%,#082f49 60%,#05233a 100%);box-shadow:inset 0 0 0 1px #22d3ee22}
@@ -81,633 +155,688 @@ button:focus-visible,select:focus-visible{outline:3px solid #06b6d4;outline-offs
 </svg>
 </div>
 <div class="eyebrow">اختبار إلكتروني تفاعلي</div><h1>مرحبًا بك في منصة الاختبارات</h1>
-<p>أجب عن الأسئلة واحدًا تلو الآخر، وستظهر نتيجتك فور الانتهاء.</p>
+<p style="margin-bottom:22px">اختر رقم النموذج، واكتب بياناتك، ثم أجب عن الأسئلة. ستظهر نتيجتك مع الإجابات الصحيحة فور الانتهاء.</p>
 <form id="studentForm">
-<label>اسم المدرسة<input name="school" required placeholder="اكتب اسم المدرسة"></label>
-<label>اسم الطالب بالكامل<input name="name" required placeholder="الاسم رباعي"></label>
-<label>كود الطالب<input name="code" required placeholder="كود الطالب"></label>
-<label>الرقم القومي للطالب<input name="national" required inputmode="numeric" minlength="14" maxlength="14" pattern="[0-9]{14}" placeholder="14 رقمًا"></label>
-<button class="primary" type="submit">ابدأ الامتحان <span>←</span></button>
+<div class="models"><h3>١) اختر النموذج</h3><div class="mgrid" id="modelGrid"></div></div>
+<label class="f">اسم المدرسة<input class="t" name="school" required placeholder="اكتب اسم المدرسة"></label>
+<label class="f">اسم الطالب بالكامل<input class="t" name="name" required placeholder="الاسم رباعي"></label>
+<label class="f" style="grid-column:1/-1">كود الطالب<input class="t" name="code" required placeholder="كود الطالب"></label>
+<button class="primary start" type="submit">ابدأ الامتحان ←</button>
 </form>
-<div class="note">يرجى التأكد من صحة البيانات قبل بدء الاختبار.</div>
+<div class="note">يرجى التأكد من صحة البيانات واختيار النموذج المطلوب قبل بدء الاختبار.</div>
 </section>
 <section id="exam" class="panel hidden">
-<div class="exam-head"><span id="sectionName">القسم</span><span id="counter">السؤال 1</span></div>
+<div class="exam-head"><span class="badge" id="modelBadge">نموذج 1</span><span id="sectionName">القسم</span><span id="counter">السؤال 1</span></div>
 <div class="progress"><i id="bar"></i></div>
 <div id="questionArea"></div>
 <div class="actions"><button id="prev" class="secondary">السابق</button><button id="next" class="primary">التالي</button></div>
 </section>
 <section id="result" class="panel hidden">
-<div class="result-icon">✓</div><div class="eyebrow">اكتمل الاختبار</div><h1>نتيجتك النهائية</h1>
-<div class="score" id="score">0%</div><p id="scoreText"></p>
+<div class="result-top"><div class="result-icon">✓</div><div class="eyebrow">اكتمل الاختبار</div><h1>نتيجتك النهائية</h1>
+<div class="score" id="score">0%</div><p id="scoreText"></p></div>
+<div class="stats" id="stats"></div>
 <div id="resultDetails" class="details"></div>
+<h3>مراجعة الإجابات الصحيحة</h3>
+<div id="review"></div>
 <div class="actions"><button id="pdf" class="primary">تحميل النتيجة PDF</button><button id="home" class="secondary">العودة للرئيسية</button></div>
 </section>
 </main>
 <footer>تصميم وتطوير منصة نصر علوان التعليمية © 2026</footer>
 
 <script>
-/* ===== بنك الأسئلة ===== */
-const BANK = {
+/* ===== النماذج الثلاثة: كل نموذج له أسئلته وإجاباته (يمكنك تعديلها هنا) ===== */
+const MODELS = {
+ "1": {
   "tf": [
-    [
-      "محركات البنزين ذات اشتعال بالضغط بينما محركات الديزل إشعال بالشرارة.",
-      false
-    ],
-    [
-      "تصنف محركات الاحتراق إلى احتراق داخلي واحتراق خارجي.",
-      true
-    ],
-    [
-      "يعمل صمام العادم على إخراج نواتج الاحتراق إلى مجمع السحب.",
-      false
-    ],
-    [
-      "يوجد في المحرك نوعا تبريد: الماء والهواء.",
-      true
-    ],
-    [
-      "تتم دورة محرك رباعي الأشواط في لفتين لعمود المرفق.",
-      true
-    ],
-    [
-      "في شوط السحب يكون صمام السحب مغلقًا وصمام العادم مفتوحًا.",
-      false
-    ],
-    [
-      "شوط المكبس هو المسافة بين النقطة الميتة العليا والنقطة الميتة السفلى.",
-      true
-    ],
-    [
-      "محرك الاحتراق الداخلي يحول الطاقة الكيميائية في الوقود إلى طاقة حرارية ثم ميكانيكية.",
-      true
-    ],
-    [
-      "يعمل المكبس على تحويل الحركة الترددية إلى حركة دورانية مباشرة.",
-      false
-    ],
-    [
-      "ترتيب الإشعال في المحرك الرباعي هو 1-2-3-4.",
-      false
-    ],
-    [
-      "تُسبك أسطوانات المحرك كتلة واحدة في نظام التبريد بالهواء.",
-      false
-    ],
-    [
-      "نظام التبريد يتحكم في درجة تشغيل المحرك.",
-      true
-    ],
-    [
-      "يمر الماء الساخن في الردياتير من الخزان العلوي إلى الخزان السفلي.",
-      true
-    ],
-    [
-      "في نظام التبريد بالهواء تزود كل أسطوانة بزعانف.",
-      true
-    ],
-    [
-      "تصمم قمصان التبريد بجسم الأسطوانات فقط.",
-      false
-    ],
-    [
-      "من مكونات نظام التبريد بالماء المضخة والمروحة والردياتير.",
-      true
-    ],
-    [
-      "يسري سائل التبريد خلال قمصان التبريد حول غرف الاحتراق والأسطوانات.",
-      true
-    ],
-    [
-      "زيادة الفقد في نظام التبريد تؤدي إلى تقليل أداء المحرك.",
-      true
-    ],
-    [
-      "المنظم الحراري (الثرموستات) يعمل كصمام يتحكم في درجة حرارة مياه التبريد.",
-      true
-    ],
-    [
-      "وظيفة الردياتير خفض درجة حرارة الماء القادم من المحرك.",
-      true
-    ],
-    [
-      "من العوامل التي تؤثر في تشغيل الفرامل ارتفاع درجة حرارة الأجزاء الاحتكاكية.",
-      true
-    ],
-    [
-      "تعمل الفرامل على نقل القوة إلى الإطارات باستخدام المجال المغناطيسي.",
-      false
-    ],
-    [
-      "دواسة الفرامل وسيلة لنقل القوة من قدم السائق إلى نظام الفرامل.",
-      true
-    ],
-    [
-      "يجب أن تكون دواسات الفرامل لينة حتى لا تسبب مشكلات في نظام الفرامل.",
-      false
-    ],
-    [
-      "سائل الفرامل وسيط هيدروليكي لنقل القوة في نظام الفرامل.",
-      true
-    ],
-    [
-      "أسطوانات الفرامل مصنوعة من الحديد وبها سطح معالج تتلامس معه الأحذية.",
-      true
-    ],
-    [
-      "تركب بطانات الاحتكاك على أحذية الفرامل بالمسامير أو اللصق.",
-      true
-    ],
-    [
-      "تستخدم الخراطيم المطاطية بدائرة الفرامل لتوصيل مواسير الفرامل بالأسطوانات عند العجلات.",
-      true
-    ],
-    [
-      "المعزز الهوائي عبارة عن علبة خشبية تحتوي على صمام وغشاء.",
-      false
-    ],
-    [
-      "أحذية الفرامل هي الجزء الذي تثبت عليه بطانة الاحتكاك التي تلامس الطنبورة.",
-      true
-    ],
-    [
-      "الغرض الرئيسي من القابض هو وصل وفصل الحركة بين المحرك وصندوق السرعات.",
-      true
-    ],
-    [
-      "يركب القابض بين صندوق السرعات والنقل النهائي.",
-      false
-    ],
-    [
-      "القابض الكهرومغناطيسي يستخدم في الأجهزة المساعدة مثل مروحة التكييف.",
-      true
-    ],
-    [
-      "وظيفة الحدافة امتصاص الذبذبات الصادرة من عمود المرفق وتخزين الطاقة في شوط القدرة.",
-      true
-    ],
-    [
-      "بلية الدبرياج (بلية العزل) ذات حلقة انزلاقية وقد تصنع من مادة جرافيتية.",
-      true
-    ],
-    [
-      "يرتكز عمود القابض على كرسيين: أحدهما مع الحدافة والآخر بمقدمة صندوق السرعات.",
-      true
-    ],
-    [
-      "تحدث عملية الفصل عندما يبعد السائق قدمه عن بدال القابض.",
-      false
-    ],
-    [
-      "تحدث عملية الوصل عندما يضغط السائق قدمه على بدال القابض.",
-      false
-    ],
-    [
-      "وظيفة الوصلة توصيل الحركة من دواسة القابض إلى شوكة العزل.",
-      true
-    ],
-    [
-      "وظيفة يايات الرجوع إعادة دواسة القابض إلى وضعها الأصلي بعد زوال الضغط.",
-      true
-    ],
-    [
-      "يأخذ المولد حركته من عمود الكامات عن طريق سير.",
-      false
-    ],
-    [
-      "يقوم المولد بتحويل الطاقة الحركية إلى طاقة كهربائية.",
-      true
-    ],
-    [
-      "إذا قطع سلك مجال مغناطيسي فإنه تتولد فيه قوة دافعة كهربائية.",
-      true
-    ],
-    [
-      "التيار المستنتج من المولد تيار مستمر.",
-      false
-    ],
-    [
-      "تصنع الفرش المستخدمة في المولد من النحاس.",
-      false
-    ],
-    [
-      "توصيلة الدلتا تستعمل عندما يراد الحصول على تيار عالٍ.",
-      true
-    ],
-    [
-      "توصيلة النجمة تستعمل عندما يراد الحصول على تيار منخفض.",
-      true
-    ],
-    [
-      "الغلاف الخارجي للمولد يصنع من الألومنيوم لتخفيف الوزن وتسهيل فقد الحرارة.",
-      true
-    ],
-    [
-      "وظيفة المنظمات مع المولد الكهربائي عدم المحافظة على الجهد المستنتج.",
-      false
-    ],
-    [
-      "تثبت البكرة على المولد وتنقل الحركة من المحرك إلى المولد بواسطة السير.",
-      true
-    ]
+   [
+    "محركات البنزين ذات اشتعال بالضغط بينما محركات الديزل إشعال بالشرارة.",
+    false
+   ],
+   [
+    "يوجد في المحرك نوعا تبريد: الماء والهواء.",
+    true
+   ],
+   [
+    "شوط المكبس هو المسافة بين النقطة الميتة العليا والنقطة الميتة السفلى.",
+    true
+   ],
+   [
+    "ترتيب الإشعال في المحرك الرباعي هو 1-2-3-4.",
+    false
+   ],
+   [
+    "يمر الماء الساخن في الردياتير من الخزان العلوي إلى الخزان السفلي.",
+    true
+   ],
+   [
+    "من مكونات نظام التبريد بالماء المضخة والمروحة والردياتير.",
+    true
+   ],
+   [
+    "المنظم الحراري (الثرموستات) يعمل كصمام يتحكم في درجة حرارة مياه التبريد.",
+    true
+   ],
+   [
+    "تعمل الفرامل على نقل القوة إلى الإطارات باستخدام المجال المغناطيسي.",
+    false
+   ],
+   [
+    "سائل الفرامل وسيط هيدروليكي لنقل القوة في نظام الفرامل.",
+    true
+   ],
+   [
+    "تستخدم الخراطيم المطاطية بدائرة الفرامل لتوصيل مواسير الفرامل بالأسطوانات عند العجلات.",
+    true
+   ],
+   [
+    "الغرض الرئيسي من القابض هو وصل وفصل الحركة بين المحرك وصندوق السرعات.",
+    true
+   ],
+   [
+    "وظيفة الحدافة امتصاص الذبذبات الصادرة من عمود المرفق وتخزين الطاقة في شوط القدرة.",
+    true
+   ],
+   [
+    "تحدث عملية الفصل عندما يبعد السائق قدمه عن بدال القابض.",
+    false
+   ],
+   [
+    "وظيفة يايات الرجوع إعادة دواسة القابض إلى وضعها الأصلي بعد زوال الضغط.",
+    true
+   ],
+   [
+    "إذا قطع سلك مجال مغناطيسي فإنه تتولد فيه قوة دافعة كهربائية.",
+    true
+   ],
+   [
+    "توصيلة الدلتا تستعمل عندما يراد الحصول على تيار عالٍ.",
+    true
+   ],
+   [
+    "وظيفة المنظمات مع المولد الكهربائي عدم المحافظة على الجهد المستنتج.",
+    false
+   ]
   ],
   "mcq": [
+   [
+    "من أجزاء ذراع التوصيل:",
     [
-      "من أجزاء ذراع التوصيل:",
-      [
-        "كتلة الأسطوانات",
-        "رأس الأسطوانة",
-        "النهاية الصغرى"
-      ],
-      2
+     "كتلة الأسطوانات",
+     "رأس الأسطوانة",
+     "النهاية الصغرى"
     ],
+    2
+   ],
+   [
+    "يثبت خزان الزيت للمحرك:",
     [
-      "يدخل الوقود والهواء داخل الأسطوانة في شوط:",
-      [
-        "السحب",
-        "القدرة",
-        "العادم"
-      ],
-      0
+     "أعلى المحرك",
+     "خارج المحرك",
+     "أسفل المحرك"
     ],
+    2
+   ],
+   [
+    "يسري سائل التبريد خلال قمصان التبريد حول:",
     [
-      "من الأجزاء الثابتة للمحرك:",
-      [
-        "عمود المرفق",
-        "رأس الأسطوانة",
-        "المكبس"
-      ],
-      1
+     "غرف الاحتراق",
+     "الأسطوانات",
+     "جميع ما سبق"
     ],
+    2
+   ],
+   [
+    "وظيفة المضخة في نظام التبريد:",
     [
-      "يثبت خزان الزيت للمحرك:",
-      [
-        "أعلى المحرك",
-        "خارج المحرك",
-        "أسفل المحرك"
-      ],
-      2
+     "توجيه الماء من الخزان السفلي إلى قمصان التبريد بالمحرك",
+     "تبريد الهواء",
+     "فتح الصمامات"
     ],
+    0
+   ],
+   [
+    "الجزء الذي تثبت عليه بطانة الاحتكاك التي تلامس الطنبورة:",
     [
-      "تفتح الصمامات بواسطة عمود:",
-      [
-        "المرفق",
-        "الكردان",
-        "الكامات"
-      ],
-      2
+     "أحذية الفرامل",
+     "تيل الفرامل",
+     "السوست"
     ],
+    0
+   ],
+   [
+    "من أنواع القوابض:",
     [
-      "يتكون المشع (الردياتير) من:",
-      [
-        "خزان علوي وسفلي",
-        "المروحة",
-        "مضخة المياه"
-      ],
-      0
+     "الحدافة",
+     "القوابض الاحتكاكية",
+     "النوابض"
     ],
+    1
+   ],
+   [
+    "قرص معدني مثبت بعمود المرفق هو:",
     [
-      "يسري سائل التبريد خلال قمصان التبريد حول:",
-      [
-        "غرف الاحتراق",
-        "الأسطوانات",
-        "جميع ما سبق"
-      ],
-      2
+     "القابض",
+     "الضغط",
+     "الحدافة"
     ],
+    2
+   ],
+   [
+    "تربط نهاية كل ملف مع بداية الملف التالي وتربط كل نقطة توصيل مع قاعدة الموحدات في:",
     [
-      "من مكونات نظام التبريد بالهواء:",
-      [
-        "التوربيني",
-        "المشع (الردياتير)",
-        "قمصان تبريد (زعانف)"
-      ],
-      2
+     "توصيلة النجمة",
+     "توصيلة الدلتا",
+     "التوصيلة المركبة"
     ],
+    1
+   ],
+   [
+    "تصنع من النحاس وتتصل بالفرشات:",
     [
-      "يسمح المنظم الحراري بمرور الماء الساخن من:",
-      [
-        "الخزان العلوي إلى السفلي",
-        "قمصان التبريد إلى الخزان العلوي للمشع",
-        "قمصان التبريد إلى الخزان السفلي"
-      ],
-      1
+     "الدايودات",
+     "عضو التوحيد",
+     "حلقات الانزلاق"
     ],
-    [
-      "وظيفة المضخة في نظام التبريد:",
-      [
-        "توجيه الماء من الخزان السفلي إلى قمصان التبريد بالمحرك",
-        "تبريد الهواء",
-        "فتح الصمامات"
-      ],
-      0
-    ],
-    [
-      "من متطلبات سائل الفرامل (الكبح):",
-      [
-        "قابلية الانضغاط",
-        "نقص المرونة",
-        "عدم قابلية الانضغاط"
-      ],
-      2
-    ],
-    [
-      "وظيفة نظام الفرامل:",
-      [
-        "وصل الحركة",
-        "تغيير السرعة",
-        "تقليل سرعة السيارة وإيقافها"
-      ],
-      2
-    ],
-    [
-      "الجزء الذي تثبت عليه بطانة الاحتكاك التي تلامس الطنبورة:",
-      [
-        "أحذية الفرامل",
-        "تيل الفرامل",
-        "السوست"
-      ],
-      0
-    ],
-    [
-      "تقوم بتزويد الضغط إلى الدائرة الفرعية بالسيارة:",
-      [
-        "الفرامل الانفرادية",
-        "الأسطوانة الفرعية",
-        "الأسطوانة الرئيسية"
-      ],
-      2
-    ],
-    [
-      "تنشأ قوى الفرملة في:",
-      [
-        "تيل الفرامل",
-        "الفرامل القرصية",
-        "السوست"
-      ],
-      1
-    ],
-    [
-      "من أنواع القوابض:",
-      [
-        "الحدافة",
-        "القوابض الاحتكاكية",
-        "النوابض"
-      ],
-      1
-    ],
-    [
-      "عمود به مراود خارجية متوافقة مع مراود داخلية بأسطوانة القابض:",
-      [
-        "عمود القابض",
-        "عمود المرفق",
-        "عمود الكردان"
-      ],
-      0
-    ],
-    [
-      "يصنع قرص القابض من لوح معدني:",
-      [
-        "دائري",
-        "مستطيل",
-        "مثلث"
-      ],
-      0
-    ],
-    [
-      "قرص معدني مثبت بعمود المرفق هو:",
-      [
-        "القابض",
-        "الضغط",
-        "الحدافة"
-      ],
-      2
-    ],
-    [
-      "يحتوي القابض ذو القوة الطاردة المركزية على أثقال:",
-      [
-        "كبيرة نسبيًا",
-        "صغيرة نسبيًا",
-        "كبيرة فقط"
-      ],
-      0
-    ],
-    [
-      "تربط نهايات الملفات الثلاث معًا، بينما توصل الأطراف الأخرى مع قاعدة الموحدات في:",
-      [
-        "توصيلة النجمة",
-        "توصيلة الدلتا",
-        "التوصيلة المركبة"
-      ],
-      0
-    ],
-    [
-      "تربط نهاية كل ملف مع بداية الملف التالي وتربط كل نقطة توصيل مع قاعدة الموحدات في:",
-      [
-        "توصيلة النجمة",
-        "توصيلة الدلتا",
-        "التوصيلة المركبة"
-      ],
-      1
-    ],
-    [
-      "لتبريد أجزاء المولد وتوفير هواء بارد نسبيًا تستخدم:",
-      [
-        "مروحة التبريد",
-        "الجسم الخارجي",
-        "الفرش الكربونية"
-      ],
-      0
-    ],
-    [
-      "تحويل التيار المتردد المتولد من المولد إلى تيار مستمر ثابت الاتجاه وظيفة:",
-      [
-        "عضو التوحيد",
-        "عضو الاستنتاج",
-        "الدايودات (السليكونات)"
-      ],
-      2
-    ],
-    [
-      "تصنع من النحاس وتتصل بالفرشات:",
-      [
-        "الدايودات",
-        "عضو التوحيد",
-        "حلقات الانزلاق"
-      ],
-      2
-    ]
+    2
+   ]
   ],
   "fill": [
-    [
-      "رأس الأسطوانة وكتلة الأسطوانات وخزان الزيت من الأجزاء ______ في المحرك.",
-      "الثابتة"
-    ],
-    [
-      "يقوم عمود ______ بتحويل حركة المكبس الترددية إلى حركة دورانية.",
-      "المرفق"
-    ],
-    [
-      "يصل ______ المكبس بعمود المرفق عن طريق بنز المكبس.",
-      "ذراع التوصيل"
-    ],
-    [
-      "نظام التبريد يتحكم في ______ تشغيل المحرك.",
-      "درجة حرارة"
-    ],
-    [
-      "يكون صمام السحب مغلقًا وصمام العادم مغلقًا في شوط ______.",
-      "الضغط"
-    ],
-    [
-      "في نظام التبريد بالهواء تنتقل الحرارة من المحرك إلى ______ مباشرة.",
-      "الهواء"
-    ],
-    [
-      "تتمثل وظيفة الردياتير في خفض درجة حرارة المياه القادمة من ______.",
-      "المحرك"
-    ],
-    [
-      "مضخة الماء تسحب الماء من الخزان ______ للردياتير إلى قمصان التبريد بالمحرك.",
-      "السفلي"
-    ],
-    [
-      "______ يعمل كصمام يتحكم في درجة حرارة مياه التبريد.",
-      "الثرموستات"
-    ],
-    [
-      "يعمل غطاء الردياتير على زيادة ضغط ______ داخل نظام التبريد.",
-      "الهواء"
-    ],
-    [
-      "تقوم وحدة التحكم الإلكترونية بحساب سرعات العجلات الأربع عن طريق حساسات ______.",
-      "السرعة"
-    ],
-    [
-      "أثناء انزلاق العجلة تتولد نتيجة الاحتكاك قوة عزم ______ تعمل على إيقاف دوران العجلة ودفعها للزحف.",
-      "فرملة"
-    ],
-    [
-      "من مميزات ______ تقليل الجهد المبذول على دواسة الفرامل.",
-      "الفرامل الهيدروليكية"
-    ],
-    [
-      "تسمى الفرامل المزودة بمنظومة المانعة للانغلاق بـ ______.",
-      "ABS"
-    ],
-    [
-      "من العوامل التي تؤثر على تشغيل الفرامل انتقال القوة من العجلة إلى ______.",
-      "الطريق"
-    ],
-    [
-      "يقوم ______ بالسيارة بنقل العزم من عمود المرفق إلى مجموعة نقل القدرة بالسيارة.",
-      "القابض"
-    ],
-    [
-      "بطانة الاحتكاك مادة احتكاكية متصلة بكل من جانبي ______.",
-      "قرص القابض"
-    ],
-    [
-      "المشوار الحر هو مقدار حركة بدال القابض قبل أن تلامس بلية الدبرياج روافع السحب لقرص ______.",
-      "الضغط"
-    ],
-    [
-      "بين قرص القابض وقرص الضغط توفر ______ السطح الاحتكاكي المقابل.",
-      "الحدافة"
-    ],
-    [
-      "عندما يضغط السائق على بدال القابض يؤدي ذلك إلى ______ قرص الضغط بعيدًا عن الحدافة.",
-      "سحب"
-    ]
+   [
+    "رأس الأسطوانة وكتلة الأسطوانات وخزان الزيت من الأجزاء ______ في المحرك.",
+    "الثابتة"
+   ],
+   [
+    "نظام التبريد يتحكم في ______ تشغيل المحرك.",
+    "درجة حرارة"
+   ],
+   [
+    "تتمثل وظيفة الردياتير في خفض درجة حرارة المياه القادمة من ______.",
+    "المحرك"
+   ],
+   [
+    "يعمل غطاء الردياتير على زيادة ضغط ______ داخل نظام التبريد.",
+    "الهواء"
+   ],
+   [
+    "من مميزات ______ تقليل الجهد المبذول على دواسة الفرامل.",
+    "الفرامل الهيدروليكية"
+   ],
+   [
+    "يقوم ______ بالسيارة بنقل العزم من عمود المرفق إلى مجموعة نقل القدرة بالسيارة.",
+    "القابض"
+   ],
+   [
+    "بين قرص القابض وقرص الضغط توفر ______ السطح الاحتكاكي المقابل.",
+    "الحدافة"
+   ]
   ],
   "matching": [
-    [
-      "يحتوي رأس الأسطوانة على العناصر الثابتة التي تسهم مباشرة في تشكيل حيز الاحتراق المغلق.",
-      "غرف الاحتراق حيث يتم بداخلها إشعال الوقود لإنتاج القدرة المطلوبة."
-    ],
-    [
-      "تستخدم شنابر الضغط في المكبس بشكل هندسي دقيق جدًا.",
-      "إحكام الضغط ومنع هروب المركبات الغازية من غرفة الاحتراق إلى علبة المرفق."
-    ],
-    [
-      "يفتح صمام السحب وصمام العادم بالتناوب الميكانيكي المدروس بواسطة:",
-      "عمود الكامات المسؤول عن فتح الصمامات وتوقيتها الزمني الدقيق."
-    ],
-    [
-      "يركب ترس الحدافة الكبير المسؤول عن بدء تشغيل وإدارة المحرك في:",
-      "نهاية عمود المرفق حيث يتم تثبيته بقوة لتوفير العزم وتحضير دوران التدوير."
-    ],
-    [
-      "تتحرك جميع المكابس حركة ترددية مستمرة داخل الأسطوانات بواسطة:",
-      "عمود المرفق الذي يتلقى الدفع الترددي من المكابس عبر أذرع التوصيل."
-    ],
-    [
-      "المشع (الردياتير) عنصر تبادل حراري رئيسي ويتكون هندسيًا من:",
-      "مجموعة من الأنابيب الصغيرة المرتبة في صفوف ويطلق عليها القلب."
-    ],
-    [
-      "المنظم الحراري (الثرموستات) يتم تركيبه ميكانيكيًا في نقطة محددة وهي:",
-      "عند مخرج مياه التبريد من رأس الأسطوانات إلى خزان المياه العلوي بالمشع لضبط الجريان."
-    ],
-    [
-      "صمام الضغط الزائد الموجود داخل غطاء الردياتير المحكم:",
-      "يعمل على زيادة الضغط داخل نظام التبريد إلى حد معين يفتح عنده الصمام لمنع الانفجار."
-    ],
-    [
-      "التبريد بالهواء يعتمد على زعانف خارجية حيث:",
-      "تنتقل الحرارة من المحرك إلى الهواء مباشرة بدون استخدام سائل أو مجاري مائية."
-    ]
+   [
+    "يحتوي رأس الأسطوانة على العناصر الثابتة التي تسهم مباشرة في تشكيل حيز الاحتراق المغلق.",
+    "غرف الاحتراق حيث يتم بداخلها إشعال الوقود لإنتاج القدرة المطلوبة."
+   ],
+   [
+    "يركب ترس الحدافة الكبير المسؤول عن بدء تشغيل وإدارة المحرك في:",
+    "نهاية عمود المرفق حيث يتم تثبيته بقوة لتوفير العزم وتحضير دوران التدوير."
+   ],
+   [
+    "المنظم الحراري (الثرموستات) يتم تركيبه ميكانيكيًا في نقطة محددة وهي:",
+    "عند مخرج مياه التبريد من رأس الأسطوانات إلى خزان المياه العلوي بالمشع لضبط الجريان."
+   ]
   ]
+ },
+ "2": {
+  "tf": [
+   [
+    "تصنف محركات الاحتراق إلى احتراق داخلي واحتراق خارجي.",
+    true
+   ],
+   [
+    "تتم دورة محرك رباعي الأشواط في لفتين لعمود المرفق.",
+    true
+   ],
+   [
+    "محرك الاحتراق الداخلي يحول الطاقة الكيميائية في الوقود إلى طاقة حرارية ثم ميكانيكية.",
+    true
+   ],
+   [
+    "تُسبك أسطوانات المحرك كتلة واحدة في نظام التبريد بالهواء.",
+    false
+   ],
+   [
+    "في نظام التبريد بالهواء تزود كل أسطوانة بزعانف.",
+    true
+   ],
+   [
+    "يسري سائل التبريد خلال قمصان التبريد حول غرف الاحتراق والأسطوانات.",
+    true
+   ],
+   [
+    "وظيفة الردياتير خفض درجة حرارة الماء القادم من المحرك.",
+    true
+   ],
+   [
+    "دواسة الفرامل وسيلة لنقل القوة من قدم السائق إلى نظام الفرامل.",
+    true
+   ],
+   [
+    "أسطوانات الفرامل مصنوعة من الحديد وبها سطح معالج تتلامس معه الأحذية.",
+    true
+   ],
+   [
+    "المعزز الهوائي عبارة عن علبة خشبية تحتوي على صمام وغشاء.",
+    false
+   ],
+   [
+    "يركب القابض بين صندوق السرعات والنقل النهائي.",
+    false
+   ],
+   [
+    "بلية الدبرياج (بلية العزل) ذات حلقة انزلاقية وقد تصنع من مادة جرافيتية.",
+    true
+   ],
+   [
+    "تحدث عملية الوصل عندما يضغط السائق قدمه على بدال القابض.",
+    false
+   ],
+   [
+    "يأخذ المولد حركته من عمود الكامات عن طريق سير.",
+    false
+   ],
+   [
+    "التيار المستنتج من المولد تيار مستمر.",
+    false
+   ],
+   [
+    "توصيلة النجمة تستعمل عندما يراد الحصول على تيار منخفض.",
+    true
+   ],
+   [
+    "تثبت البكرة على المولد وتنقل الحركة من المحرك إلى المولد بواسطة السير.",
+    true
+   ]
+  ],
+  "mcq": [
+   [
+    "يدخل الوقود والهواء داخل الأسطوانة في شوط:",
+    [
+     "السحب",
+     "القدرة",
+     "العادم"
+    ],
+    0
+   ],
+   [
+    "تفتح الصمامات بواسطة عمود:",
+    [
+     "المرفق",
+     "الكردان",
+     "الكامات"
+    ],
+    2
+   ],
+   [
+    "من مكونات نظام التبريد بالهواء:",
+    [
+     "التوربيني",
+     "المشع (الردياتير)",
+     "قمصان تبريد (زعانف)"
+    ],
+    2
+   ],
+   [
+    "من متطلبات سائل الفرامل (الكبح):",
+    [
+     "قابلية الانضغاط",
+     "نقص المرونة",
+     "عدم قابلية الانضغاط"
+    ],
+    2
+   ],
+   [
+    "تقوم بتزويد الضغط إلى الدائرة الفرعية بالسيارة:",
+    [
+     "الفرامل الانفرادية",
+     "الأسطوانة الفرعية",
+     "الأسطوانة الرئيسية"
+    ],
+    2
+   ],
+   [
+    "عمود به مراود خارجية متوافقة مع مراود داخلية بأسطوانة القابض:",
+    [
+     "عمود القابض",
+     "عمود المرفق",
+     "عمود الكردان"
+    ],
+    0
+   ],
+   [
+    "يحتوي القابض ذو القوة الطاردة المركزية على أثقال:",
+    [
+     "كبيرة نسبيًا",
+     "صغيرة نسبيًا",
+     "كبيرة فقط"
+    ],
+    0
+   ],
+   [
+    "لتبريد أجزاء المولد وتوفير هواء بارد نسبيًا تستخدم:",
+    [
+     "مروحة التبريد",
+     "الجسم الخارجي",
+     "الفرش الكربونية"
+    ],
+    0
+   ]
+  ],
+  "fill": [
+   [
+    "يقوم عمود ______ بتحويل حركة المكبس الترددية إلى حركة دورانية.",
+    "المرفق"
+   ],
+   [
+    "يكون صمام السحب مغلقًا وصمام العادم مغلقًا في شوط ______.",
+    "الضغط"
+   ],
+   [
+    "مضخة الماء تسحب الماء من الخزان ______ للردياتير إلى قمصان التبريد بالمحرك.",
+    "السفلي"
+   ],
+   [
+    "تقوم وحدة التحكم الإلكترونية بحساب سرعات العجلات الأربع عن طريق حساسات ______.",
+    "السرعة"
+   ],
+   [
+    "تسمى الفرامل المزودة بمنظومة المانعة للانغلاق بـ ______.",
+    "ABS"
+   ],
+   [
+    "بطانة الاحتكاك مادة احتكاكية متصلة بكل من جانبي ______.",
+    "قرص القابض"
+   ],
+   [
+    "عندما يضغط السائق على بدال القابض يؤدي ذلك إلى ______ قرص الضغط بعيدًا عن الحدافة.",
+    "سحب"
+   ]
+  ],
+  "matching": [
+   [
+    "تستخدم شنابر الضغط في المكبس بشكل هندسي دقيق جدًا.",
+    "إحكام الضغط ومنع هروب المركبات الغازية من غرفة الاحتراق إلى علبة المرفق."
+   ],
+   [
+    "تتحرك جميع المكابس حركة ترددية مستمرة داخل الأسطوانات بواسطة:",
+    "عمود المرفق الذي يتلقى الدفع الترددي من المكابس عبر أذرع التوصيل."
+   ],
+   [
+    "صمام الضغط الزائد الموجود داخل غطاء الردياتير المحكم:",
+    "يعمل على زيادة الضغط داخل نظام التبريد إلى حد معين يفتح عنده الصمام لمنع الانفجار."
+   ]
+  ]
+ },
+ "3": {
+  "tf": [
+   [
+    "يعمل صمام العادم على إخراج نواتج الاحتراق إلى مجمع السحب.",
+    false
+   ],
+   [
+    "في شوط السحب يكون صمام السحب مغلقًا وصمام العادم مفتوحًا.",
+    false
+   ],
+   [
+    "يعمل المكبس على تحويل الحركة الترددية إلى حركة دورانية مباشرة.",
+    false
+   ],
+   [
+    "نظام التبريد يتحكم في درجة تشغيل المحرك.",
+    true
+   ],
+   [
+    "تصمم قمصان التبريد بجسم الأسطوانات فقط.",
+    false
+   ],
+   [
+    "زيادة الفقد في نظام التبريد تؤدي إلى تقليل أداء المحرك.",
+    true
+   ],
+   [
+    "من العوامل التي تؤثر في تشغيل الفرامل ارتفاع درجة حرارة الأجزاء الاحتكاكية.",
+    true
+   ],
+   [
+    "يجب أن تكون دواسات الفرامل لينة حتى لا تسبب مشكلات في نظام الفرامل.",
+    false
+   ],
+   [
+    "تركب بطانات الاحتكاك على أحذية الفرامل بالمسامير أو اللصق.",
+    true
+   ],
+   [
+    "أحذية الفرامل هي الجزء الذي تثبت عليه بطانة الاحتكاك التي تلامس الطنبورة.",
+    true
+   ],
+   [
+    "القابض الكهرومغناطيسي يستخدم في الأجهزة المساعدة مثل مروحة التكييف.",
+    true
+   ],
+   [
+    "يرتكز عمود القابض على كرسيين: أحدهما مع الحدافة والآخر بمقدمة صندوق السرعات.",
+    true
+   ],
+   [
+    "وظيفة الوصلة توصيل الحركة من دواسة القابض إلى شوكة العزل.",
+    true
+   ],
+   [
+    "يقوم المولد بتحويل الطاقة الحركية إلى طاقة كهربائية.",
+    true
+   ],
+   [
+    "تصنع الفرش المستخدمة في المولد من النحاس.",
+    false
+   ],
+   [
+    "الغلاف الخارجي للمولد يصنع من الألومنيوم لتخفيف الوزن وتسهيل فقد الحرارة.",
+    true
+   ]
+  ],
+  "mcq": [
+   [
+    "من الأجزاء الثابتة للمحرك:",
+    [
+     "عمود المرفق",
+     "رأس الأسطوانة",
+     "المكبس"
+    ],
+    1
+   ],
+   [
+    "يتكون المشع (الردياتير) من:",
+    [
+     "خزان علوي وسفلي",
+     "المروحة",
+     "مضخة المياه"
+    ],
+    0
+   ],
+   [
+    "يسمح المنظم الحراري بمرور الماء الساخن من:",
+    [
+     "الخزان العلوي إلى السفلي",
+     "قمصان التبريد إلى الخزان العلوي للمشع",
+     "قمصان التبريد إلى الخزان السفلي"
+    ],
+    1
+   ],
+   [
+    "وظيفة نظام الفرامل:",
+    [
+     "وصل الحركة",
+     "تغيير السرعة",
+     "تقليل سرعة السيارة وإيقافها"
+    ],
+    2
+   ],
+   [
+    "تنشأ قوى الفرملة في:",
+    [
+     "تيل الفرامل",
+     "الفرامل القرصية",
+     "السوست"
+    ],
+    1
+   ],
+   [
+    "يصنع قرص القابض من لوح معدني:",
+    [
+     "دائري",
+     "مستطيل",
+     "مثلث"
+    ],
+    0
+   ],
+   [
+    "تربط نهايات الملفات الثلاث معًا، بينما توصل الأطراف الأخرى مع قاعدة الموحدات في:",
+    [
+     "توصيلة النجمة",
+     "توصيلة الدلتا",
+     "التوصيلة المركبة"
+    ],
+    0
+   ],
+   [
+    "تحويل التيار المتردد المتولد من المولد إلى تيار مستمر ثابت الاتجاه وظيفة:",
+    [
+     "عضو التوحيد",
+     "عضو الاستنتاج",
+     "الدايودات (السليكونات)"
+    ],
+    2
+   ]
+  ],
+  "fill": [
+   [
+    "يصل ______ المكبس بعمود المرفق عن طريق بنز المكبس.",
+    "ذراع التوصيل"
+   ],
+   [
+    "في نظام التبريد بالهواء تنتقل الحرارة من المحرك إلى ______ مباشرة.",
+    "الهواء"
+   ],
+   [
+    "______ يعمل كصمام يتحكم في درجة حرارة مياه التبريد.",
+    "الثرموستات"
+   ],
+   [
+    "أثناء انزلاق العجلة تتولد نتيجة الاحتكاك قوة عزم ______ تعمل على إيقاف دوران العجلة ودفعها للزحف.",
+    "فرملة"
+   ],
+   [
+    "من العوامل التي تؤثر على تشغيل الفرامل انتقال القوة من العجلة إلى ______.",
+    "الطريق"
+   ],
+   [
+    "المشوار الحر هو مقدار حركة بدال القابض قبل أن تلامس بلية الدبرياج روافع السحب لقرص ______.",
+    "الضغط"
+   ]
+  ],
+  "matching": [
+   [
+    "يفتح صمام السحب وصمام العادم بالتناوب الميكانيكي المدروس بواسطة:",
+    "عمود الكامات المسؤول عن فتح الصمامات وتوقيتها الزمني الدقيق."
+   ],
+   [
+    "المشع (الردياتير) عنصر تبادل حراري رئيسي ويتكون هندسيًا من:",
+    "مجموعة من الأنابيب الصغيرة المرتبة في صفوف ويطلق عليها القلب."
+   ],
+   [
+    "التبريد بالهواء يعتمد على زعانف خارجية حيث:",
+    "تنتقل الحرارة من المحرك إلى الهواء مباشرة بدون استخدام سائل أو مجاري مائية."
+   ]
+  ]
+ }
 };
-
 </script>
 <script>
 /* ===== تشغيل الامتحان ===== */
-const sections=[
- {name:"أولًا: الصح والخطأ",type:"tf",points:2,items:BANK.tf},
- {name:"ثانيًا: الاختيار من متعدد",type:"mcq",points:4,items:BANK.mcq},
- {name:"ثالثًا: أكمل الفراغ",type:"fill",points:5,items:BANK.fill},
- {name:"رابعًا: التوصيل والمطابقة",type:"matching",points:5,items:BANK.matching}
+const SECTION_DEF=[
+ {name:"أولًا: الصح والخطأ",type:"tf",points:2,key:"tf"},
+ {name:"ثانيًا: الاختيار من متعدد",type:"mcq",points:4,key:"mcq"},
+ {name:"ثالثًا: أكمل الفراغ",type:"fill",points:5,key:"fill"},
+ {name:"رابعًا: التوصيل والمطابقة",type:"matching",points:5,key:"matching"}
 ];
-let questions=[]; sections.forEach(s=>s.items.forEach((item,i)=>questions.push({section:s.name,type:s.type,points:s.points,item,index:i})));
-let answers={},current=0,student={},finalResult=null;
+const LETTERS=["أ","ب","ج","د"];
 const $=id=>document.getElementById(id);
-$("studentForm").addEventListener("submit",e=>{e.preventDefault();student=Object.fromEntries(new FormData(e.target));$("welcome").classList.add("hidden");$("exam").classList.remove("hidden");render()});
+let questions=[],answers={},current=0,student={},finalResult=null,matchOrder=[];
+function countOf(m){return SECTION_DEF.reduce((n,s)=>n+MODELS[m][s.key].length,0)}
+$("modelGrid").innerHTML=Object.keys(MODELS).map((m,i)=>`<label class="mcard"><input type="radio" name="model" value="${m}" required ${i===0?"checked":""}><span><small>نموذج</small><em>${m}</em><small>${countOf(m)} سؤالًا</small></span></label>`).join("");
+$("studentForm").addEventListener("submit",e=>{
+ e.preventDefault();student=Object.fromEntries(new FormData(e.target));
+ const M=MODELS[student.model];
+ questions=[];SECTION_DEF.forEach(s=>M[s.key].forEach((item,i)=>questions.push({section:s.name,type:s.type,points:s.points,item,index:i})));
+ const mt=M.matching.map((_,i)=>i);matchOrder=mt.slice(1).concat(mt.slice(0,1)); /* ترتيب مختلف للعبارات حتى لا يكون الترتيب دليلًا */
+ answers={};current=0;
+ $("modelBadge").textContent="نموذج "+student.model;
+ $("welcome").classList.add("hidden");$("exam").classList.remove("hidden");render();window.scrollTo({top:0});
+});
 function render(){
- const q=questions[current],n=current+1;
+ const q=questions[current],n=current+1,M=MODELS[student.model];
  $("sectionName").textContent=q.section;$("counter").textContent=`السؤال ${n} من ${questions.length}`;
  $("bar").style.width=(n/questions.length*100)+"%";
- let title="",controls="";
- if(q.type==="tf"){title=q.item[0];controls=`<div class="choices">${[[true,"صح"],[false,"خطأ"]].map(([v,t])=>`<label class="choice"><input type="radio" name="answer" value="${v}" ${answers[current]===v?"checked":""}><span>${t}</span></label>`).join("")}</div>`}
- if(q.type==="mcq"){title=q.item[0];controls=`<div class="choices">${q.item[1].map((v,i)=>`<label class="choice"><input type="radio" name="answer" value="${i}" ${answers[current]===i?"checked":""}><span>${["أ","ب","ج"][i]}) ${v}</span></label>`).join("")}</div>`}
- if(q.type==="fill"){title=q.item[0];controls=`<input class="answer" id="fillAnswer" placeholder="اكتب الإجابة هنا" value="${escapeHtml(answers[current]||"")}">`}
- if(q.type==="matching"){title=q.item[0];controls=`<div class="qtype">اختر العبارة المكملة الصحيحة:</div><select class="answer" id="matchAnswer"><option value="">-- اختر الإجابة --</option>${BANK.matching.map((x,i)=>`<option value="${i}" ${answers[current]===i?"selected":""}>${i+1}) ${x[1]}</option>`).join("")}</select>`}
+ let controls="";const title=q.item[0];
+ if(q.type==="tf")controls=`<div class="choices">${[[true,"صح"],[false,"خطأ"]].map(([v,t])=>`<label class="choice"><input type="radio" name="answer" value="${v}" ${answers[current]===v?"checked":""}><span>${t}</span></label>`).join("")}</div>`;
+ if(q.type==="mcq")controls=`<div class="choices">${q.item[1].map((v,i)=>`<label class="choice"><input type="radio" name="answer" value="${i}" ${answers[current]===i?"checked":""}><span>${LETTERS[i]}) ${v}</span></label>`).join("")}</div>`;
+ if(q.type==="fill")controls=`<input class="answer" id="fillAnswer" placeholder="اكتب الإجابة هنا" value="${escapeHtml(answers[current]||"")}">`;
+ if(q.type==="matching")controls=`<div class="qtype">اختر العبارة المكملة الصحيحة:</div><select class="answer" id="matchAnswer"><option value="">-- اختر الإجابة --</option>${matchOrder.map((idx,pos)=>`<option value="${idx}" ${answers[current]===idx?"selected":""}>${LETTERS[pos]}) ${M.matching[idx][1]}</option>`).join("")}</select>`;
  $("questionArea").innerHTML=`<div class="qtype">${q.section} • ${q.points} درجات</div><h2 class="question">${title}</h2>${controls}`;
  document.querySelectorAll('input[name="answer"]').forEach(el=>el.addEventListener("change",()=>answers[current]=el.value==="true"?true:el.value==="false"?false:Number(el.value)));
  const fill=$("fillAnswer");if(fill)fill.addEventListener("input",()=>answers[current]=fill.value.trim());
  const match=$("matchAnswer");if(match)match.addEventListener("change",()=>answers[current]=match.value===""?undefined:Number(match.value));
- $("prev").disabled=current===0;$("prev").style.opacity=current===0?".4":"1";
+ $("prev").disabled=current===0;
  $("next").textContent=current===questions.length-1?"إنهاء الاختبار":"السؤال التالي";
 }
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 $("prev").onclick=()=>{if(current>0){current--;render()}};
 $("next").onclick=()=>{if(current<questions.length-1){current++;render()}else finish()};
+function isRight(q,a){
+ if(a===undefined||a==="")return false;
+ if(q.type==="tf")return a===q.item[1];
+ if(q.type==="mcq")return a===q.item[2];
+ if(q.type==="fill")return normalize(a)===normalize(q.item[1]);
+ return Number(a)===q.index;
+}
+function show(q,a,right){
+ const M=MODELS[student.model];
+ if(right){ /* الإجابة الصحيحة */
+  if(q.type==="tf")return q.item[1]?"صح":"خطأ";
+  if(q.type==="mcq")return `${LETTERS[q.item[2]]}) ${q.item[1][q.item[2]]}`;
+  if(q.type==="fill")return q.item[1];
+  return M.matching[q.index][1];
+ }
+ if(a===undefined||a==="")return "لم تجب";
+ if(q.type==="tf")return a?"صح":"خطأ";
+ if(q.type==="mcq")return `${LETTERS[a]}) ${q.item[1][a]}`;
+ if(q.type==="fill")return a;
+ return M.matching[a][1];
+}
 function finish(){
- let earned=0,total=0,correct=0,unanswered=0,by={};
- questions.forEach((q,i)=>{total+=q.points;let a=answers[i],ok=false;
- if(a===undefined||a===""){unanswered++}
- else if(q.type==="tf")ok=a===q.item[1];
- else if(q.type==="mcq")ok=a===q.item[2];
- else if(q.type==="fill")ok=normalize(a)===normalize(q.item[1]);
- else if(q.type==="matching")ok=Number(a)===q.index;
- if(ok){earned+=q.points;correct++}
- by[q.section]??={earned:0,total:0};by[q.section].total+=q.points;if(ok)by[q.section].earned+=q.points;
+ let earned=0,total=0,correct=0,unanswered=0,by={},rev="";
+ questions.forEach((q,i)=>{total+=q.points;const a=answers[i],skip=(a===undefined||a===""),ok=isRight(q,a);
+  if(skip)unanswered++;if(ok){earned+=q.points;correct++}
+  by[q.section]??={earned:0,total:0};by[q.section].total+=q.points;if(ok)by[q.section].earned+=q.points;
+  const st=ok?"ok":skip?"skip":"no",lbl=ok?"إجابة صحيحة":skip?"لم تجب":"إجابة خاطئة";
+  rev+=`<div class="rev ${st}"><div class="q"><i>${i+1}.</i>${q.item[0]}</div><div class="a"><span class="tag">${lbl}</span><br>`+
+   (ok?`إجابتك: <span class="right">${escapeHtml(show(q,a,true))}</span>`:`إجابتك: <span class="you bad">${escapeHtml(show(q,a,false))}</span><br>الإجابة الصحيحة: <span class="right">${escapeHtml(show(q,a,true))}</span>`)+`</div></div>`;
  });
  finalResult={earned,total,correct,unanswered,percent:Math.round(earned/total*100),by};
  $("exam").classList.add("hidden");$("result").classList.remove("hidden");
  $("score").textContent=finalResult.percent+"%";
  $("scoreText").textContent=`${student.name}، حصلت على ${earned} من ${total} درجة.`;
- $("resultDetails").innerHTML=`<b>اسم الطالب:</b> ${escapeHtml(student.name)}<br><b>المدرسة:</b> ${escapeHtml(student.school)}<br><b>كود الطالب:</b> ${escapeHtml(student.code)}<br><b>عدد الأسئلة:</b> ${questions.length}<br><b>الإجابات الصحيحة:</b> ${correct}<br><b>الأسئلة غير المجابة:</b> ${unanswered}<br><b>التقدير:</b> ${grade(finalResult.percent)}<hr>${Object.entries(by).map(([k,v])=>`${k}: ${v.earned} / ${v.total}`).join("<br>")}`;
+ $("stats").innerHTML=`<div class="stat g"><strong>${correct}</strong>صحيحة</div><div class="stat r"><strong>${questions.length-correct-unanswered}</strong>خاطئة</div><div class="stat y"><strong>${unanswered}</strong>بدون إجابة</div>`;
+ $("resultDetails").innerHTML=`<b>النموذج:</b> رقم ${student.model}<br><b>اسم الطالب:</b> ${escapeHtml(student.name)}<br><b>المدرسة:</b> ${escapeHtml(student.school)}<br><b>كود الطالب:</b> ${escapeHtml(student.code)}<br><b>عدد الأسئلة:</b> ${questions.length}<br><b>التقدير:</b> ${grade(finalResult.percent)}<hr>${Object.entries(by).map(([k,v])=>`${k}: ${v.earned} / ${v.total}`).join("<br>")}`;
+ $("review").innerHTML=rev;
  window.scrollTo({top:0,behavior:"smooth"});
 }
 function normalize(s){return String(s).trim().toLowerCase().replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/\s+/g,"")}
